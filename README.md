@@ -1,5 +1,9 @@
 # mixture-of-loops
 
+> [!IMPORTANT]
+> **Archived 2026-12-29 — this Agent Skills package is retired and no longer used or maintained.**
+> Its pipeline work lives on as the **`specstride orchestrate` verb** in **[specstride-core](https://github.com/mairp/specstride-core)**: `specstride orchestrate <FEATURE> [--repo DIR] [--harness ID] [--dry-run]` composes derive → validate → launch → supervise on the engine itself. The `mixture-of-loops` and `specstride-batch` skills in this repo are frozen; start at [specstride.ai](https://specstride.ai).
+
 [![CI](https://github.com/mairp/mixture-of-loops/actions/workflows/ci.yml/badge.svg)](https://github.com/mairp/mixture-of-loops/actions/workflows/ci.yml)
 [![Built with Specstride](https://img.shields.io/badge/built%20with-Specstride-5a9a0a)](https://specstride.ai)
 
